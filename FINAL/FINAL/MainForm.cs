@@ -29,5 +29,25 @@ namespace FINAL
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void Label2Click(object sender, EventArgs e)
+		{
+			
+		}
+		
+		void BtnIngresarClick(object sender, EventArgs e)
+		{
+			
+			if(txtContraseña.Text == "1234" && txtUsuario.Text == "Tu_Usuario")
+			{
+				MDI f=new MDI();
+				f.Show();
+				this.Hide();
+			}
+			else
+			{
+				MessageBox.Show("LA CONTRASEÑA Y EL NOMBRE DE USUARIO SON INCORRECTOS");
+			}
+		}
 	}
 }
