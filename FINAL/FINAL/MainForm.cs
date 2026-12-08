@@ -49,5 +49,10 @@ namespace FINAL
 				MessageBox.Show("LA CONTRASEÑA Y EL NOMBRE DE USUARIO SON INCORRECTOS");
 			}
 		}
+		
+		void LblUsuarioClick(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }
