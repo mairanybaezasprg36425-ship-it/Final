@@ -48,6 +48,7 @@ namespace FINAL
 			// 
 			// lblUsuario
 			// 
+			this.lblUsuario.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
 			this.lblUsuario.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.lblUsuario.Location = new System.Drawing.Point(155, 32);
 			this.lblUsuario.Name = "lblUsuario";
@@ -57,10 +58,11 @@ namespace FINAL
 			// 
 			// lblContraseña
 			// 
+			this.lblContraseña.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
 			this.lblContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.lblContraseña.Location = new System.Drawing.Point(144, 92);
 			this.lblContraseña.Name = "lblContraseña";
-			this.lblContraseña.Size = new System.Drawing.Size(140, 23);
+			this.lblContraseña.Size = new System.Drawing.Size(135, 23);
 			this.lblContraseña.TabIndex = 1;
 			this.lblContraseña.Text = "Contraseña :";
 			this.lblContraseña.Click += new System.EventHandler(this.Label2Click);
@@ -74,7 +76,7 @@ namespace FINAL
 			// 
 			// txtContraseña
 			// 
-			this.txtContraseña.Location = new System.Drawing.Point(274, 95);
+			this.txtContraseña.Location = new System.Drawing.Point(285, 97);
 			this.txtContraseña.Name = "txtContraseña";
 			this.txtContraseña.PasswordChar = '*';
 			this.txtContraseña.Size = new System.Drawing.Size(130, 20);
@@ -82,13 +84,14 @@ namespace FINAL
 			// 
 			// btnIngresar
 			// 
+			this.btnIngresar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
 			this.btnIngresar.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnIngresar.Location = new System.Drawing.Point(135, 147);
 			this.btnIngresar.Name = "btnIngresar";
 			this.btnIngresar.Size = new System.Drawing.Size(131, 47);
 			this.btnIngresar.TabIndex = 4;
 			this.btnIngresar.Text = "Ingresar";
-			this.btnIngresar.UseVisualStyleBackColor = true;
+			this.btnIngresar.UseVisualStyleBackColor = false;
 			this.btnIngresar.Click += new System.EventHandler(this.BtnIngresarClick);
 			// 
 			// pictureBox1
@@ -105,7 +108,9 @@ namespace FINAL
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(414, 215);
+			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+			this.ClientSize = new System.Drawing.Size(426, 215);
 			this.Controls.Add(this.pictureBox1);
 			this.Controls.Add(this.btnIngresar);
 			this.Controls.Add(this.txtContraseña);
