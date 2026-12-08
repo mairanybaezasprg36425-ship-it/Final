@@ -36,12 +36,16 @@ namespace FINAL
 		/// </summary>
 		private void InitializeComponent()
 		{
+			this.SuspendLayout();
 			// 
 			// CRUD
 			// 
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.Text = "CRUD";
+			this.ClientSize = new System.Drawing.Size(468, 324);
 			this.Name = "CRUD";
+			this.Text = "CRUD";
+			this.ResumeLayout(false);
 		}
 	}
 }

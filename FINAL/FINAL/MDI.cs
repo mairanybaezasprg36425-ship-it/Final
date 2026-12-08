@@ -28,5 +28,15 @@ namespace FINAL
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void Label1Click(object sender, EventArgs e)
+		{
+			
+		}
+		
+		void ToolStripButton2Click(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }
