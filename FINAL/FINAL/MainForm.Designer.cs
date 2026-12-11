@@ -54,7 +54,7 @@ namespace FINAL
 			this.lblUsuario.Size = new System.Drawing.Size(165, 52);
 			this.lblUsuario.TabIndex = 0;
 			this.lblUsuario.Text = "Usuario :";
-			this.lblUsuario.Click += new System.EventHandler(this.LblUsuarioClick);
+		//	this.lblUsuario.Click += new System.EventHandler(this.LblUsuarioClick);
 			// 
 			// lblContraseña
 			// 
@@ -66,7 +66,7 @@ namespace FINAL
 			this.lblContraseña.Size = new System.Drawing.Size(222, 47);
 			this.lblContraseña.TabIndex = 1;
 			this.lblContraseña.Text = "Contraseña :";
-			this.lblContraseña.Click += new System.EventHandler(this.Label2Click);
+			//this.lblContraseña.Click += new System.EventHandler(this.Label2Click);
 			// 
 			// txtUsuario
 			// 
