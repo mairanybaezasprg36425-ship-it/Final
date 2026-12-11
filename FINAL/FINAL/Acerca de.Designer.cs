@@ -44,7 +44,6 @@ namespace FINAL
 			this.label5 = new System.Windows.Forms.Label();
 			this.label6 = new System.Windows.Forms.Label();
 			this.label7 = new System.Windows.Forms.Label();
-			this.label8 = new System.Windows.Forms.Label();
 			this.button1 = new System.Windows.Forms.Button();
 			this.SuspendLayout();
 			// 
@@ -125,23 +124,12 @@ namespace FINAL
 			this.label7.TabIndex = 6;
 			this.label7.Text = "Ivanna Perez Villagomez";
 			// 
-			// label8
-			// 
-			this.label8.BackColor = System.Drawing.Color.White;
-			this.label8.Font = new System.Drawing.Font("PMingLiU-ExtB", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
-			this.label8.Location = new System.Drawing.Point(50, 384);
-			this.label8.Name = "label8";
-			this.label8.Size = new System.Drawing.Size(358, 23);
-			this.label8.TabIndex = 7;
-			this.label8.Text = "Pedro Miguel";
-			// 
 			// button1
 			// 
 			this.button1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
 			this.button1.Font = new System.Drawing.Font("Showcard Gothic", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.button1.ForeColor = System.Drawing.Color.White;
-			this.button1.Location = new System.Drawing.Point(163, 441);
+			this.button1.Location = new System.Drawing.Point(159, 417);
 			this.button1.Name = "button1";
 			this.button1.Size = new System.Drawing.Size(134, 38);
 			this.button1.TabIndex = 8;
@@ -156,7 +144,6 @@ namespace FINAL
 			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
 			this.ClientSize = new System.Drawing.Size(458, 507);
 			this.Controls.Add(this.button1);
-			this.Controls.Add(this.label8);
 			this.Controls.Add(this.label7);
 			this.Controls.Add(this.label6);
 			this.Controls.Add(this.label5);
@@ -169,7 +156,6 @@ namespace FINAL
 			this.ResumeLayout(false);
 		}
 		private System.Windows.Forms.Button button1;
-		private System.Windows.Forms.Label label8;
 		private System.Windows.Forms.Label label7;
 		private System.Windows.Forms.Label label6;
 		private System.Windows.Forms.Label label5;
