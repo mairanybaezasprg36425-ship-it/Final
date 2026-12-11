@@ -49,10 +49,10 @@ namespace FINAL
 		
 		void ToolStripButton1Click(object sender, EventArgs e)
 		{
-			/*CRUD C=new CRUD();
+			Form1 C=new Form1();
 			C.Show();
 			this.Hide();	
-			*/		
+				
 		}
 		
 		void ToolStripButton3Click(object sender, EventArgs e)

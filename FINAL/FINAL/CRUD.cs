@@ -19,16 +19,16 @@ namespace FINAL
 	/// </summary>
 	public partial class frmUsuarios : Form
 	{
-		//private string cadenaConexion=@"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=Sistema maistro.mdb;";
+		private string cadenaConexion=@"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=Sistema maistro.mdb;";
 		public frmUsuarios()
 		{
 			
 			//InitializeComponent();
-			//CargarDatos(); //carga la tabla de nose que
+			CargarDatos(); //carga la tabla de nose que
 			
 		}
 		//1.Read (leer y mostrar la tabla)
-		/*private void CargarDatos()
+		private void CargarDatos()
 		{
 			using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
 			{
@@ -40,7 +40,7 @@ namespace FINAL
 					OleDbDataAdapter da = new OleDbDataAdapter(query, conn);
 						DataTable dt = new DataTable();
 					da.Fill(dt);
-					dgvUsuarios.DataSource = dt;        
+					//dgvUsuarios.DataSource = dt;        
 				}
 				catch (Exception ex)
 				{
@@ -51,7 +51,7 @@ namespace FINAL
 		// 2. CREATE (Agrega nuevo usuario)
 		void BtnGuardarClick(object sender, EventArgs e)
 		{
-			if(string.IsNullOrWhiteSpace(txtUsuario.Text) || string.IsNullOrWhiteSpace(txtClave.Text))
+			/*if(string.IsNullOrWhiteSpace(txtUsuario.Text) || string.IsNullOrWhiteSpace(txtClave.Text))
 			{
 				MessageBox.Show("Completa usuario y contraseña","Aviso",MessageBoxButtons.OK,MessageBoxIcon.Warning);
 				return;
@@ -77,11 +77,12 @@ namespace FINAL
 					MessageBox.Show("ERROR al guardar:\n" + ex.Message, "ERROR", MessageBoxButtons.OK,MessageBoxIcon.Error);
 				}
 			}
+			*/
 		}
 		
 		void BtnEditarClick(object sender, EventArgs e)
 		{
-			txtID.ReadOnly=false;
+			/*txtID.ReadOnly=false;
 			if(string.IsNullOrWhiteSpace(txtID.Text))
              {
                  MessageBox.Show("Completa usuario y contraseña","Aviso",MessageBoxButtons.OK,MessageBoxIcon.Warning);
@@ -110,14 +111,16 @@ namespace FINAL
                      MessageBox.Show("ERROR al guardar:\n" + ex.Message, "ERROR", MessageBoxButtons.OK,MessageBoxIcon.Error);
                  }
          	}
+         	*/
 		}
 		
 		private void LimpiarCampos()
 		{
-			txtID.Clear();
+			/*txtID.Clear();
 			txtUsuario.Clear();
 			txtClave.Clear();
 			txtUsuario.Focus();
+			*/
 		}
 		
 		void BtnLimpiarClick(object sender, EventArgs e)
@@ -127,7 +130,7 @@ namespace FINAL
 		//4. DELETE (Elimina usuarios)
 		void BtnEliminarClick(object sender, EventArgs e)
 		{
-			if(string.IsNullOrWhiteSpace(txtID.Text))
+			/*if(string.IsNullOrWhiteSpace(txtID.Text))
 			{
 				MessageBox.Show("Selecciona un usuario de la tabla primero","Aviso",MessageBoxButtons.OK,MessageBoxIcon.Warning);
 				return;
@@ -155,18 +158,20 @@ namespace FINAL
 					MessageBox.Show("Error al eliminar:\n"+ ex.Message,"Error",MessageBoxButtons.OK,MessageBoxIcon.Error);
 				}
 			}
+			*/
 		}
 		
 		void DgvUsuariosCellClick(object sender, DataGridViewCellEventArgs e)
 		{
-			if(e.RowIndex >= 0)
+			/*if(e.RowIndex >= 0)
 			{
 				DataGridViewRow fila = dgvUsuarios.Rows[e.RowIndex];
 				txtID.Text = fila.Cells["Id"].Value.ToString();
 				txtUsuario.Text = fila.Cells["Usuario"].Value.ToString();
 				txtClave.Text = fila.Cells["Clave"].Value.ToString();
 			}
+			*/
 		}
-		*/
+		
 	}
 }

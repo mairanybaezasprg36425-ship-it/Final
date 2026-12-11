@@ -31,7 +31,7 @@ namespace FINAL
 				try
 				{
 					conn.Open();
-					string query = "SELECT COUNT(*) FROM Usuarios WHERE Usuario=? AND clave=?";
+					string query = "SELECT COUNT(*) FROM Usuarios WHERE Usuario=? AND Clave=?";
 					
 					using (OleDbCommand cmd = new OleDbCommand(query, conn))
 					{
